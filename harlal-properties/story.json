@@ -1,0 +1,91 @@
+{
+ "slug": "harlal-properties",
+ "client_display_name": "Harlal Properties",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 98293 96183",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "cast": "west",
+ "style": "fresh_monsoon",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#4E7D7A"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S11-west-fresh_monsoon-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Harlal Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early.",
+   "sub": "Own It Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules.",
+   "sub": "Your Place. Your Rules."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "First Salary",
+   "line": "The salary message"
+  },
+  {
+   "n": 2,
+   "title": "The Shared Room",
+   "line": "Roommates and chaos"
+  },
+  {
+   "n": 3,
+   "title": "Imagining Home",
+   "line": "Where the furniture goes"
+  },
+  {
+   "n": 4,
+   "title": "Parents on the Call",
+   "line": "Proud parents, far away"
+  },
+  {
+   "n": 5,
+   "title": "Own Keys",
+   "line": "Own door, own keys"
+  },
+  {
+   "n": 6,
+   "title": "Housewarming",
+   "line": "With Harlal Properties"
+  }
+ ],
+ "hero_weight_kb": 566,
+ "scene_sizes_kb": {
+  "s1": 100,
+  "s2": 96,
+  "s3": 75,
+  "s4": 76,
+  "s5": 117,
+  "s6": 99
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Jaipur deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v1 kept: laptop large centre-right, protagonist's face grazes paste zone; v2 worse (laptop centre-left, both friends' faces in zone); comp1 paste sits inside the laptop screen, reads clean",
+  "s2-v2 kept: window huge centre-right, NO face in paste zone; v1 worse (window bottom-left, woman's face in zone); comp2 paste sits inside the window, reads clean",
+  "pre-existing shared-group defects: comp5 keys barely visible; comp4 portal reads as picture above laptop, not screen; desk looks wet/outdoor."
+ ]
+}
