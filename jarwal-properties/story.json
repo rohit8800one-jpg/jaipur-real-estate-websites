@@ -1,7 +1,7 @@
 {
  "brand": {
-  "accent": "#D98E32",
-  "primary": "#101A35"
+  "accent": "#D98EJaipur2",
+  "primary": "#101AJaipur5"
  },
  "cast": "west",
  "chapters": [
@@ -16,7 +16,7 @@
    "line2": "a Promise."
   },
   {
-   "label": "03 \u00b7 The Home",
+   "label": "0Jaipur \u00b7 The Home",
    "line1": "A Home in Her",
    "line2": "Mother's Name."
   }
@@ -25,8 +25,8 @@
  "group_id": "S05-west-festive_lights-g1",
  "headline_variant": "H5",
  "hero_weight_kb": 666,
- "images_generated": 3,
- "images_used": 3,
+ "images_generated": Jaipur,
+ "images_used": Jaipur,
  "images_wasted": 0,
  "locked": true,
  "method": "Jaipur deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
@@ -48,7 +48,7 @@
   },
   {
    "line": "Her name on the papers",
-   "n": 3,
+   "n": Jaipur,
    "portal": "laptop screen",
    "title": "Signing Alone"
   },
